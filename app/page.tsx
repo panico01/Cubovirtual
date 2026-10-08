@@ -8,10 +8,11 @@ import Footer from './components/Footer'
 import WhyUs from './components/WhyUs'
 import ScrollAnimation from './components/ScrollAnimation'
 import Portfolio from './components/Portfolio'
+import Videos from './components/Videos'
 
 export const metadata: Metadata = {
   title: 'Criação de Sites e Sistemas sob Medida | Cubo Virtual',
-  description: 'Criação de sites, sistemas sob medida, aplicativos e tráfego pago para empresas de todo o Brasil. Planos a partir de R$ 29,90/mês e atendimento pelo WhatsApp.',
+  description: 'Criação de sites, sistemas sob medida, vídeos para anúncio, edição de fotos e tráfego pago para empresas de todo o Brasil. Planos a partir de R$ 29,90/mês e atendimento pelo WhatsApp.',
   alternates: { canonical: '/' },
 }
 
@@ -31,6 +32,10 @@ export default function Home() {
 
       <ScrollAnimation>
         <Portfolio />
+      </ScrollAnimation>
+
+      <ScrollAnimation>
+        <Videos />
       </ScrollAnimation>
 
       <ScrollAnimation>

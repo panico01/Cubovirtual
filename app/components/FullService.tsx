@@ -1,11 +1,14 @@
-import { ArrowUpRight, BarChart3, Code2, Lightbulb, Palette, Share2, Smartphone } from 'lucide-react'
+import { ArrowUpRight, BarChart3, Clapperboard, Code2, Globe, ImagePlus, Lightbulb, Palette, Share2, Smartphone } from 'lucide-react'
 
 const services = [
-  { icon: Smartphone, code: 'APP', title: 'Aplicativos mobile', text: 'Experiências nativas e híbridas para iOS e Android.' },
+  { icon: Clapperboard, code: 'VID', title: 'Vídeos para anúncio', text: 'Reels, Stories e criativos editados com legenda, trilha, narração e copy que prende nos primeiros segundos.' },
+  { icon: ImagePlus, code: 'ART', title: 'Edição de fotos e artes', text: 'Tratamento de foto de produto, posts e stories com a sua marca, prontos para o feed e para anunciar.' },
+  { icon: BarChart3, code: 'ADS', title: 'Tráfego pago', text: 'Meta Ads e Google Ads da campanha ao relatório: público, criativo e orçamento ajustados pelos números.' },
+  { icon: Globe, code: 'WEB', title: 'Sites e lojas virtuais', text: 'Páginas rápidas e lojas com catálogo e pedido pelo WhatsApp, no seu domínio.' },
   { icon: Code2, code: 'SYS', title: 'Sistemas personalizados', text: 'Ferramentas sob medida para organizar e acelerar operações.' },
-  { icon: BarChart3, code: 'ADS', title: 'Tráfego pago', text: 'Campanhas orientadas a dados para atrair quem realmente importa.' },
-  { icon: Palette, code: 'ID', title: 'Identidade visual', text: 'Marcas coerentes, reconhecíveis e prontas para se destacar.' },
+  { icon: Smartphone, code: 'APP', title: 'Aplicativos mobile', text: 'Experiências nativas e híbridas para iOS e Android.' },
   { icon: Share2, code: 'SOC', title: 'Redes sociais', text: 'Conteúdo e presença capazes de construir comunidade.' },
+  { icon: Palette, code: 'ID', title: 'Identidade visual', text: 'Marcas coerentes, reconhecíveis e prontas para se destacar.' },
   { icon: Lightbulb, code: 'MKT', title: 'Consultoria digital', text: 'Clareza estratégica para escolher e executar o próximo passo.' },
 ]
 

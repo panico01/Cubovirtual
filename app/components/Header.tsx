@@ -9,6 +9,7 @@ const navItems = [
   { href: '/#metodo', label: 'Método' },
   { href: '/#servicos', label: 'Soluções' },
   { href: '/#portfolio', label: 'Portfólio' },
+  { href: '/#videos', label: 'Vídeos' },
   { href: '/#planos', label: 'Planos' },
 ]
 
