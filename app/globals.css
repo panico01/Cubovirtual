@@ -109,3 +109,7 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* ficha da demo Solare entrando pela direita */
+@keyframes solare-in { from { transform: translateX(100%); } }
+.solare-sheet { animation: solare-in .3s cubic-bezier(.2, .8, .2, 1); }

@@ -40,6 +40,18 @@ function Screen({ project }: { project: Project }) {
           ))}
         </div>
       )
+    case 'solare-imoveis':
+      return (
+        <div className="grid grid-cols-3 gap-2">
+          {[0, 1, 2].map((i) => (
+            <div key={i} className="space-y-1.5 overflow-hidden rounded-md" style={{ background: `${fg}0d` }}>
+              <span className="block aspect-[4/3]" style={i === 1 ? hot : dim} />
+              <span className="mx-1.5 block h-1.5 w-2/3 rounded-full" style={dim} />
+              <span className="mx-1.5 mb-1.5 block h-1.5 w-1/3 rounded-full" style={i === 1 ? hot : dim} />
+            </div>
+          ))}
+        </div>
+      )
     case 'brasa-burger':
       return (
         <div className="grid grid-cols-3 gap-3">
