@@ -6,7 +6,7 @@ import { ArrowLeft, ArrowUpRight, Bath, BedDouble, CalendarCheck, Car, Heart, Ma
 import credits from './credits.json'
 import { MAX_PRICE, PERIODS, brl, defaultFilters, filterProperties, financing, hoods, kinds, monthlyCost, priceLabel, properties, propertyOf, visitDays, type Deal, type Filters, type Property } from './data'
 
-const WHATSAPP = `https://wa.me/5517991191582?text=${encodeURIComponent('Vi a demo da Solare Imóveis no portfólio e quero um site assim para minha imobiliária.')}`
+const WHATSAPP = `https://wa.me/5521920428152?text=${encodeURIComponent('Vi a demo da Solare Imóveis no portfólio e quero um site assim para minha imobiliária.')}`
 const FAVS = 'solare-favs'
 const display = 'font-[family-name:var(--s-display)]'
 const control = 'min-h-11 cursor-pointer rounded-xl border border-[#0F2A3D]/15 bg-white px-3 text-sm font-semibold text-[#13212C] outline-none focus-visible:ring-2 focus-visible:ring-[#B9853A]'

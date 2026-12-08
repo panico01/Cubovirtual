@@ -10,7 +10,7 @@ import { seed, toKey, weekStart, type Appt } from './data'
 
 // Guarda a agenda por semana; numa semana nova a demo recomeça com dados frescos
 const KEY = 'vitalle-demo-v2'
-const WHATSAPP = `https://wa.me/5517991191582?text=${encodeURIComponent('Vi a demo da Vitalle Clínica no portfólio e quero um sistema de agendamento.')}`
+const WHATSAPP = `https://wa.me/5521920428152?text=${encodeURIComponent('Vi a demo da Vitalle Clínica no portfólio e quero um sistema de agendamento.')}`
 
 type View = 'paciente' | 'clinica'
 

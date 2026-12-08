@@ -8,7 +8,7 @@ import credits from './credits.json'
 import CarSheet, { display } from './CarSheet'
 import { bestOf, bodies, brl, carOf, cars, defaultFilters, filterCars, installment, km, type Car, type Filters } from './data'
 
-const WHATSAPP = `https://wa.me/5517991191582?text=${encodeURIComponent('Vi a demo da Vértice Motors no portfólio e quero um site assim para minha loja de veículos.')}`
+const WHATSAPP = `https://wa.me/5521920428152?text=${encodeURIComponent('Vi a demo da Vértice Motors no portfólio e quero um site assim para minha loja de veículos.')}`
 const control = 'min-h-11 rounded-xl border border-black/10 bg-white px-3 text-sm font-semibold outline-none focus:border-[#D7263D]'
 
 export default function VerticeApp() {

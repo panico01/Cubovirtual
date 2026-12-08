@@ -12,7 +12,7 @@ const videos = [
   { slug: 'salao', client: 'Studio Glamour', segment: 'Salão de beleza' },
 ]
 
-const whatsapp = `https://wa.me/5517991191582?text=${encodeURIComponent('Olá! Vim pelo site e quero um vídeo para o meu negócio.')}`
+const whatsapp = `https://wa.me/5521920428152?text=${encodeURIComponent('Olá! Vim pelo site e quero um vídeo para o meu negócio.')}`
 
 function Phone({ slug, client, segment }: (typeof videos)[number]) {
   const ref = useRef<HTMLVideoElement>(null)

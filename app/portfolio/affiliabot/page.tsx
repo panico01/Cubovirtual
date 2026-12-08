@@ -32,7 +32,7 @@ const engineering = [
 ]
 
 export default function AffiliabotCase() {
-  const whatsapp = `https://wa.me/5517991191582?text=${encodeURIComponent('Vi o case do AffiliaBOT no portfólio e quero conversar sobre um sistema.')}`
+  const whatsapp = `https://wa.me/5521920428152?text=${encodeURIComponent('Vi o case do AffiliaBOT no portfólio e quero conversar sobre um sistema.')}`
 
   return (
     <main>

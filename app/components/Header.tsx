@@ -41,7 +41,7 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <ThemeSwitcher />
           <a
-            href="https://wa.me/5517991191582?text=Vim%20pelo%20site%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+            href="https://wa.me/5521920428152?text=Vim%20pelo%20site%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
             target="_blank"
             rel="noopener noreferrer"
             className="hidden min-h-11 items-center gap-2 border-2 border-ink bg-accent px-5 text-sm font-extrabold text-black shadow-brutal-sm transition-transform hover:-translate-y-0.5 sm:inline-flex"
@@ -69,7 +69,7 @@ export default function Header() {
                 <span className="mr-4 text-xs text-primary">0{index + 1}</span>{item.label}
               </a>
             ))}
-            <a href="https://wa.me/5517991191582" className="mt-4 flex min-h-12 items-center justify-center bg-accent font-extrabold text-black">
+            <a href="https://wa.me/5521920428152" className="mt-4 flex min-h-12 items-center justify-center bg-accent font-extrabold text-black">
               Falar no WhatsApp
             </a>
           </div>

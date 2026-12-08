@@ -35,7 +35,7 @@ export default async function ProjectPage({ params }: Props) {
   const project = await findProject(params)
   if (!project) notFound()
 
-  const whatsapp = `https://wa.me/5517991191582?text=${encodeURIComponent(`Vi o projeto ${project.client} no portfólio e quero um sistema de ${project.system.toLowerCase()}.`)}`
+  const whatsapp = `https://wa.me/5521920428152?text=${encodeURIComponent(`Vi o projeto ${project.client} no portfólio e quero um sistema de ${project.system.toLowerCase()}.`)}`
 
   return (
     <main>

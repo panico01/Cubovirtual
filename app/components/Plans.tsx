@@ -30,7 +30,7 @@ export default function Plans() {
 
   const openPlan = (event: React.MouseEvent<HTMLAnchorElement>, plan: string) => {
     event.preventDefault()
-    const url = `https://wa.me/5517991191582?text=${encodeURIComponent(`Olá! Vim pelo site e tenho interesse no plano ${plan}.`)}`
+    const url = `https://wa.me/5521920428152?text=${encodeURIComponent(`Olá! Vim pelo site e tenho interesse no plano ${plan}.`)}`
     if (typeof window.gtag_report_conversion === 'function') window.gtag_report_conversion(url)
     else window.open(url, '_blank', 'noopener,noreferrer')
   }
@@ -53,7 +53,7 @@ export default function Plans() {
           {plans.map((plan) => {
             const price = billing === 'annual' ? plan.annual : plan.monthly
             const total = (Number(plan.annual.replace(',', '.')) * 12).toFixed(2).replace('.', ',')
-            const href = `https://wa.me/5517991191582?text=${encodeURIComponent(`Olá! Tenho interesse no plano ${plan.name}.`)}`
+            const href = `https://wa.me/5521920428152?text=${encodeURIComponent(`Olá! Tenho interesse no plano ${plan.name}.`)}`
             return (
               <article key={plan.name} className={`relative flex flex-col border-2 p-7 sm:p-8 ${plan.recommended ? 'border-ink bg-primary text-white shadow-brutal' : 'border-line bg-card'}`}>
                 {plan.recommended && <span className="absolute right-0 top-0 bg-accent px-3 py-2 text-xs font-extrabold uppercase tracking-widest text-black">Mais escolhido</span>}

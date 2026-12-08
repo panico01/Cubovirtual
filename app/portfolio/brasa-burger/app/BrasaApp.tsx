@@ -11,7 +11,7 @@ import Tracking from './Tracking'
 import { addToCart, brl, productOf, trackState, totals, type CartItem, type Order, type Product } from './data'
 
 const KEY = 'brasa-demo-v1'
-const WHATSAPP = `https://wa.me/5517991191582?text=${encodeURIComponent('Vi a demo da Brasa Burger no portfólio e quero um cardápio digital assim.')}`
+const WHATSAPP = `https://wa.me/5521920428152?text=${encodeURIComponent('Vi a demo da Brasa Burger no portfólio e quero um cardápio digital assim.')}`
 
 export default function BrasaApp() {
   const [ready, setReady] = useState(false)

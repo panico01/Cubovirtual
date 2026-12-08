@@ -13,7 +13,7 @@ import { display } from './ui'
 // Recomeça com dados frescos a cada dia, para as datas relativas ("há 2 h") sempre fazerem sentido
 const KEY = 'horizonte-demo-v1'
 const MAX_LIVE = 8
-const WHATSAPP = `https://wa.me/5517991191582?text=${encodeURIComponent('Vi a demo do CRM Horizonte Imóveis no portfólio e quero um sistema assim.')}`
+const WHATSAPP = `https://wa.me/5521920428152?text=${encodeURIComponent('Vi a demo do CRM Horizonte Imóveis no portfólio e quero um sistema assim.')}`
 
 export type Notify = (msg: string, tone?: 'ok' | 'error' | 'lead') => void
 type View = 'painel' | 'funil'

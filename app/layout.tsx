@@ -31,7 +31,7 @@ const jsonLd = {
   name: "Cubo Virtual",
   url: "https://cubovirtual.com.br/",
   image: "https://cubovirtual.com.br/opengraph-image.png",
-  telephone: "+55-17-99119-1582",
+  telephone: "+55-21-92042-8152",
   email: "contato@cubovirtual.com.br",
   address: { "@type": "PostalAddress", addressLocality: "Sumaré", addressRegion: "SP", addressCountry: "BR" },
   areaServed: { "@type": "Country", name: "Brasil" },
